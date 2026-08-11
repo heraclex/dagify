@@ -1,0 +1,10 @@
+customers:
+  schema: bronze
+  table: customers
+  format: delta
+
+orders:
+  schema: bronze
+  table: orders
+  format: delta
+
