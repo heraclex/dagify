@@ -58,8 +58,8 @@ if [ "$FIRST_INSTALL" = true ]; then
 
     echo "⚙️ Performing Initial Setup..."
 
-    echo "Installing test packages from $SCRIPT_DIR/requirements-test.txt"
-    pip install -r "$SCRIPT_DIR/requirements-test.txt"
+    echo "Installing test packages from $SCRIPT_DIR/requirements.txt"
+    pip install -r "$SCRIPT_DIR/requirements.txt"
 else
     echo "🏃 Skipping install (Environment already initialized). Use 'rm -rf $VENV_NAME' to force a refresh."
 fi
