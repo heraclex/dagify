@@ -13,6 +13,7 @@
 .pyenv*
 .venv
 .python-version
+.idea
 
 # ignore .DS_Store files created by Mac OS
 **/.DS_Store
